@@ -153,10 +153,10 @@
     ".orient":{
       "owner": "icm4x6xa",
       "x":{ "type": "str", "ver": "1",
-        "data": "-y"
+        "data": "+y"
       },
       "y":{ "type": "str", "ver": "1",
-        "data": "-x"
+        "data": "+x"
       },
       "z":{ "type": "str", "ver": "1",
         "data": "-z"
