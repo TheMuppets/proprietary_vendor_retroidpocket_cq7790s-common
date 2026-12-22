@@ -323,9 +323,6 @@ PRODUCT_PACKAGES += \
     android.hardware.bluetooth@1.0-impl-qti \
     android.hardware.bluetooth@aidl-impl-qti \
     audio.bluetooth_qti.default \
-    libaudiocorehal.default \
-    libaudiocorehal.qti \
-    libaudioeffecthal.qti \
     libqtigatekeeper \
     mbedtls_qti \
     qc_bcs_lib \
@@ -362,11 +359,9 @@ PRODUCT_PACKAGES += \
     libadreno_utils \
     libadsp_default_listener \
     libadsprpc \
-    libar-pal \
     libarmemlog \
     libaudio_log_utils \
-    libaudioplatformconverter.qti \
-    libaudioserviceexampleimpl \
+    libaudioserviceexampleimpl_vendor \
     libbacklight-calib \
     libbluetooth_audio_session_aidl_qti \
     libbluetooth_audio_session_qti \
